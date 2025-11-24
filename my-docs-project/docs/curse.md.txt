@@ -1,8 +1,7 @@
-# curse
+# ⚠️ Помилки та особливості (Прокляття)
 
-curse curse curse curse curse curse curse
-curse curse curse curse curse curse curse
-curse curse curse curse curse curse curse
-curse curse curse curse curse curse curse
-curse curse curse curse curse curse curse
-curse cursecurse curse curse curse curse 
+Тут зібрані деякі "прокляття" або типові проблеми, з якими можна зіткнутися під час роботи з MkDocs:
+
+1.  **Помилка 404:** Найчастіше виникає, якщо ви забули додати новий файл до секції `nav` у `mkdocs.yml` та/або не виконали команду `mkdocs gh-deploy` після внесення змін.
+2.  **Неправильні відступи в YAML:** Файл `mkdocs.yml` дуже чутливий до відступів (використовуйте лише пробіли). Неправильні відступи призводять до помилок парсингу.
+3.  **Кеш браузера:** Іноді після деплою потрібно очистити кеш браузера або відкрити сайт у режимі інкогніто, щоб побачити останні зміни.
