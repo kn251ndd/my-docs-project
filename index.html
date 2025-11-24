@@ -25,9 +25,28 @@
         <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
             <div class="container">
                 <a class="navbar-brand" href=".">Документація до лаби</a>
+                <!-- Expander button -->
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
 
                 <!-- Expanded navigation -->
                 <div id="navbar-collapse" class="navbar-collapse collapse">
+                        <!-- Main navigation -->
+                        <ul class="nav navbar-nav">
+                            <li class="nav-item">
+                                <a href="." class="nav-link active" aria-current="page">Головна</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="info.md" class="nav-link">Інформація про проект</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="curse.md" class="nav-link">Прокляття</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="blablabla.md" class="nav-link">Бла-бла-бла</a>
+                            </li>
+                        </ul>
 
                     <ul class="nav navbar-nav ms-md-auto">
                         <li class="nav-item">
@@ -65,11 +84,11 @@
 <h1 id="_1">Ласкаво просимо до документації</h1>
 <p>Це головна сторінка нашого проєкту. Тут ви знайдете
 необхідну інформацію</p>
-<ul>
-<li><a href="info/">Інформація про проєкт</a></li>
-<li><a href="curse/">Прокляття MkDocs</a></li>
-<li><a href="blablabla/">Бла-бла-бла</a></li>
-</ul></div>
+<p>nav:
+  - 'Головна': 'index.md'
+  - 'Інформація про проект': 'info.md'
+  - 'Прокляття': 'curse.md'
+  - 'Бла-бла-бла': 'blablabla.md'</p></div>
             </div>
         </div>
 
@@ -151,5 +170,5 @@
 
 <!--
 MkDocs version : 1.6.1
-Build Date UTC : 2025-11-24 14:03:48.903228+00:00
+Build Date UTC : 2025-11-24 14:08:01.169000+00:00
 -->
